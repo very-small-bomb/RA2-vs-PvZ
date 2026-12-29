@@ -4,15 +4,14 @@
 
 <p align="center"><strong>用《红色警戒 2》的部队，守住《植物大战僵尸》的后院。</strong></p>
 <p align="center">Windows 电脑版　·　免费同人游戏　·　4 个章节，20 关</p>
-<p align="center"><a href="https://github.com/9chiking9-ship-it/RA2-vs-PvZ/releases/latest"><strong>下载游戏 v0.10.26</strong></a>　·　<a href="https://www.bilibili.com/video/BV1siSuzVEEL/">B 站介绍视频</a>　·　<a href="docs/download.md">安装与存档</a>　·　<a href="CHANGELOG.md">更新日志</a></p>
+<p align="center"><a href="https://github.com/9chiking9-ship-it/RA2-vs-PvZ/releases/latest"><strong>下载游戏 v0.10.27</strong></a>　·　<a href="https://www.bilibili.com/video/BV1siSuzVEEL/">B 站介绍视频</a>　·　<a href="docs/download.md">安装与存档</a>　·　<a href="CHANGELOG.md">更新日志</a></p>
 
 在草坪上建基地、采矿、造坦克。部队可以自由移动，跨行攻击僵尸。除了常规防守，还有传送带、碾压、铁塔和海战。
 
-## v0.10.26 更新公告
+## v0.10.27 更新公告 · 铁塔
 
-- 传送带前 10 波不变，从第 11 波开始降低出怪倍率。铁塔关也降低了出怪倍率。
-- 修复铁塔击落蹦极僵尸时误毁建筑、矿车停在矿场不动等问题。
-- 幻影坦克伪装时不再受到豌豆和篮球的伤害。现在可以在菜单里自定义红警快捷键。
+- 第 30 波：矿工僵尸从 10 只减至 5 只。第一批 3 只，15 秒后再来 2 只。
+- 第 40 波：尤里援军从 27～54 个单位减至 7～14 个。
 
 [完整更新日志](CHANGELOG.md) · [常见问题](docs/faq.md) · [启动排查](docs/known-issues.md) · [反馈问题](docs/feedback.md)
 
