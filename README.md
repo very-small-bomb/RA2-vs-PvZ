@@ -6,7 +6,7 @@
 
 在《植物大战僵尸》的草坪上建造基地，指挥《红色警戒 2》的部队抵御僵尸。
 
-[下载游戏（Windows）](https://github.com/9chiking9-ship-it/RA2-vs-PvZ/releases/latest) · [安装与存档](docs/download.md) · [B 站介绍视频](https://www.bilibili.com/video/BV1siSuzVEEL/) · [更新日志](CHANGELOG.md)
+[下载游戏（Windows）](https://github.com/very-small-bomb/RA2-vs-PvZ/releases/latest) · [安装与存档](docs/download.md) · [B 站介绍视频](https://www.bilibili.com/video/BV1siSuzVEEL/) · [更新日志](CHANGELOG.md)
 
 [常见问题](docs/faq.md) · [启动排查](docs/known-issues.md) · [反馈问题](docs/feedback.md)
 

@@ -4,7 +4,7 @@
 
 **v0.10.28 · 推荐 Windows 10 或 11 · 约 376 MiB**
 
-打开 [v0.10.28 发行页](https://github.com/9chiking9-ship-it/RA2-vs-PvZ/releases/tag/v0.10.28)，展开 **Assets（下载文件）**，选择 **RA2-vs-PvZ-v0.10.28.zip**。名称相近的 `Source code (zip)` 是本页文档的打包文件，里面没有游戏。
+打开 [v0.10.28 发行页](https://github.com/very-small-bomb/RA2-vs-PvZ/releases/tag/v0.10.28)，展开 **Assets（下载文件）**，选择 **RA2-vs-PvZ-v0.10.28.zip**。名称相近的 `Source code (zip)` 是本页文档的打包文件，里面没有游戏。
 
 > **下载前请注意**：游戏使用双引擎桥接程序和红警扩展加载器。启动器、桥接库和加载器没有数字签名，包内的植僵汉化程序保留了已失效的原厂签名。若安全软件拦截，请先停止运行，核实来源并[查看拦截记录](known-issues.md)。不要关闭安全防护。
 
@@ -39,7 +39,7 @@
 
 ## 核对下载文件
 
-v0.10.28 的压缩包大小为 **394,076,177 字节**。[下载 SHA-256 校验文件](../checksums/RA2-vs-PvZ-v0.10.28.zip.sha256)。
+v0.10.28 的压缩包大小为 **394,103,410 字节**。[下载 SHA-256 校验文件](../checksums/RA2-vs-PvZ-v0.10.28.zip.sha256)。
 
 如需手动核对，在 ZIP 所在文件夹打开 PowerShell，运行：
 
