@@ -4,14 +4,15 @@
 
 <p align="center"><strong>用《红色警戒 2》的部队，守住《植物大战僵尸》的后院。</strong></p>
 <p align="center">Windows 电脑版　·　免费同人游戏　·　4 个章节，20 关</p>
-<p align="center"><a href="https://github.com/9chiking9-ship-it/RA2-vs-PvZ/releases/latest"><strong>下载游戏 v0.10.27</strong></a>　·　<a href="https://www.bilibili.com/video/BV1siSuzVEEL/">B 站介绍视频</a>　·　<a href="docs/download.md">安装与存档</a>　·　<a href="CHANGELOG.md">更新日志</a></p>
+<p align="center"><a href="https://github.com/9chiking9-ship-it/RA2-vs-PvZ/releases/latest"><strong>下载游戏 v0.10.28</strong></a>　·　<a href="https://www.bilibili.com/video/BV1siSuzVEEL/">B 站介绍视频</a>　·　<a href="docs/download.md">安装与存档</a>　·　<a href="CHANGELOG.md">更新日志</a></p>
 
 在草坪上建基地、采矿、造坦克。部队可以自由移动，跨行攻击僵尸。除了常规防守，还有传送带、碾压、铁塔和海战。
 
-## v0.10.27 更新公告 · 铁塔
+## v0.10.28 更新公告 · 奖励箱、矿车与飞碟
 
-- 第 30 波：矿工僵尸从 10 只减至 5 只。第一批 3 只，15 秒后再来 2 只。
-- 第 40 波：尤里援军从 27～54 个单位减至 7～14 个。
+- 通关「碾压」可获得奖励箱卡，已通关的旧存档不用重打。带上这张卡，地图上每 2 分钟会随机出现一个奖励箱。
+- 武装矿车可以边采矿边开火，不再自动追着僵尸跑。
+- 修复了 3-4 和「海战」中飞碟突然消失、在地图外攻击建筑的问题。
 
 [完整更新日志](CHANGELOG.md) · [常见问题](docs/faq.md) · [启动排查](docs/known-issues.md) · [反馈问题](docs/feedback.md)
 
