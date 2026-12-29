@@ -12,7 +12,7 @@
 
 ## 记录卡顿或闪退
 
-[下载排查工具](https://github.com/very-small-bomb/RA2-vs-PvZ/releases/download/v0.10.28/Troubleshooter.zip)，解压后双击「红警大战僵尸-排查工具.exe」，无需替换任何游戏文件。
+[下载排查工具](https://github.com/very-small-bomb/RA2-vs-PvZ/releases/download/v0.10.29/Troubleshooter.zip)，解压后双击「红警大战僵尸-排查工具.exe」，无需替换任何游戏文件。
 
 - 卡顿：在「对局记录」点「开始记录」，确认采样数在增加。出现卡顿后再玩约 20 秒，停止记录。
 - 闪退：在「闪退记录」按日期、关卡和波次选中出错的那一局。

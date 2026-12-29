@@ -13,7 +13,7 @@
 
 0x0 是退出时的返回值。旧版在清理进程后才记录，无法单独说明原因。新版看“启动1”和“启动2”：**关闭前=仍运行**表示清理前进程还在，**提前退出、关闭前=0x0** 表示它自己先退出了。恢复 0 项表示检查过、没有文件需要替换。
 
-[下载 0x0 详细排查指南（TXT）](https://github.com/very-small-bomb/RA2-vs-PvZ/releases/download/v0.10.28/Startup-0x0.txt) · [下载排查工具（ZIP）](https://github.com/very-small-bomb/RA2-vs-PvZ/releases/download/v0.10.28/Troubleshooter.zip)
+[下载 0x0 详细排查指南（TXT）](https://github.com/very-small-bomb/RA2-vs-PvZ/releases/download/v0.10.29/Startup-0x0.txt) · [下载排查工具（ZIP）](https://github.com/very-small-bomb/RA2-vs-PvZ/releases/download/v0.10.29/Troubleshooter.zip)
 
 ## 双击没反应，或启动器不见了
 
@@ -35,7 +35,7 @@
 
 | 文件 | 在游戏中的用途 |
 | --- | --- |
-| `红警大战僵尸-v0.10.28.exe` | 启动器，负责检查文件并启动两个引擎 |
+| `红警大战僵尸-v0.10.29.exe` | 启动器，负责检查文件并启动两个引擎 |
 | `游戏\ra2\Syringe.exe` | 红警扩展加载器 |
 | `游戏\GameBridge.dll` 与 `游戏\ra2\GameBridge.dll` | 分别供两端使用，负责在两个引擎之间同步数据 |
 

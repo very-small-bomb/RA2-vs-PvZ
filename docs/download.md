@@ -2,9 +2,9 @@
 
 # 下载与安装
 
-**v0.10.28 · 推荐 Windows 10 或 11 · 约 376 MiB**
+**v0.10.29 · 推荐 Windows 10 或 11 · 约 376 MiB**
 
-打开 [v0.10.28 发行页](https://github.com/very-small-bomb/RA2-vs-PvZ/releases/tag/v0.10.28)，展开 **Assets（下载文件）**，选择 **RA2-vs-PvZ-v0.10.28.zip**。名称相近的 `Source code (zip)` 是本页文档的打包文件，里面没有游戏。
+打开 [v0.10.29 发行页](https://github.com/very-small-bomb/RA2-vs-PvZ/releases/tag/v0.10.29)，展开 **Assets（下载文件）**，选择 **RA2-vs-PvZ-v0.10.29.zip**。名称相近的 `Source code (zip)` 是本页文档的打包文件，里面没有游戏。
 
 > **下载前请注意**：游戏使用双引擎桥接程序和红警扩展加载器。启动器、桥接库和加载器没有数字签名，包内的植僵汉化程序保留了已失效的原厂签名。若安全软件拦截，请先停止运行，核实来源并[查看拦截记录](known-issues.md)。不要关闭安全防护。
 
@@ -15,7 +15,7 @@
 
    | 名称 | 用途 |
    | --- | --- |
-   | **红警大战僵尸-v0.10.28.exe** | 双击这个文件启动游戏 |
+   | **红警大战僵尸-v0.10.29.exe** | 双击这个文件启动游戏 |
    | 开始游戏前.txt | 操作、存档、更新和反馈说明 |
    | 启动自检.html | 游戏打不开时，用浏览器检查文件是否缺失 |
    | 游戏 | 引擎、地图和资源，请保持目录结构不变 |
@@ -39,12 +39,12 @@
 
 ## 核对下载文件
 
-v0.10.28 的压缩包大小为 **394,103,410 字节**。[下载 SHA-256 校验文件](../checksums/RA2-vs-PvZ-v0.10.28.zip.sha256)。
+v0.10.29 的压缩包大小为 **394,108,611 字节**。[下载 SHA-256 校验文件](../checksums/RA2-vs-PvZ-v0.10.29.zip.sha256)。
 
 如需手动核对，在 ZIP 所在文件夹打开 PowerShell，运行：
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath '.\RA2-vs-PvZ-v0.10.28.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath '.\RA2-vs-PvZ-v0.10.29.zip'
 ```
 
 将结果中的 Hash 与校验文件第一串字符比较，字母大小写不影响结果。不同则不要运行。校验值只能确认文件是否与本次发布一致。
